@@ -1,5 +1,9 @@
 
 <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:1D4ED8,100:6D28D9&height=200&section=header&text=Kavya%20Sree&fontSize=48&fontColor=EAF2FF&animation=fadeIn&fontAlignY=35&desc=Data%20Science%20%7C%20AI%20%26%20Machine%20Learning&descAlignY=55&descSize=18" width="100%" alt="Kavya Sree banner"/>
+</p>
+
+<p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:1D4ED8,100:6D28D9&height=200&section=header&text=Kavya%20Sree&fontSize=48&fontColor=EAF2FF&animation=fadeIn&fontAlignY=35&desc=Data%20Science%20%7C%20AI%20%26%20Machine%20Learning&descAlignY=55&descSize=18"
     width="100%"
